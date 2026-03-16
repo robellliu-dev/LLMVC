@@ -106,3 +106,10 @@ Open a discussion or comment on the issue directly.
 ## License
 
 MIT
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-16
